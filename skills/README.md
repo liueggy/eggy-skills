@@ -5,6 +5,7 @@
 | 技能 | 路径 | 说明 |
 |---|---|---|
 | firefly-board | `skills/firefly-board/SKILL.md` | Firefly 控制主板 `192.168.31.50` 的开发、运维、ROS、mihomo、GPIO/I2C/UART 调试技能。 |
+| `orion-design` | [Orion Design](orion-design/SKILL.md) | 借鉴 Orion Store 设计界面，包含四套配色、分组、形变、导航与跨平台交互验收。 |
 
 ## 添加新技能
 

@@ -11,6 +11,7 @@ eggy_skiils/
 ├── README.md
 └── skills/
     ├── README.md
+    ├── orion-design/
     └── firefly-board/
         └── SKILL.md
 ```
@@ -28,6 +29,7 @@ assets/        模板、图片等资源
 | 技能 | 路径 | 用途 |
 |---|---|---|
 | `firefly-board` | `skills/firefly-board/SKILL.md` | Firefly 控制主板专属开发/运维/调试技能，覆盖 SSH/ADB 连接、ROS Noetic、mihomo 代理、GPIO/I2C/UART/串口调试、开发工具与恢复流程。 |
+| `orion-design` | [Orion Design](skills/orion-design/SKILL.md) | 借鉴 Orion Store 设计界面，包含四套配色、分组、形变、导航与跨平台交互验收。 |
 
 ## 新增技能约定
 

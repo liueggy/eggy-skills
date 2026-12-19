@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orion Design"
+  short_description: "Build Orion-inspired adaptive interfaces and motion"
+  default_prompt: "Use $orion-design to implement and verify this interface."
