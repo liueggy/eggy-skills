@@ -1,35 +1,43 @@
-# eggy_skiils
+# eggy-skills
 
-这是我的个人 AI Agent Skills 仓库，用来集中存放平时工作、学习、设备开发、自动化运维中沉淀下来的可复用技能。
+个人 Agent 技能库。按需安装单个技能，保留目录内的脚本、参考资料和模板。Minis 的默认安装位置为 `/var/minis/skills/<name>/`。运行脚本前请核对依赖、路径和权限。
 
-> 仓库名 `eggy_skiils` 按创建时的指定拼写保留。
+## 技能索引
 
-## 仓库结构
+### 机器人与嵌入式
 
-```text
-eggy_skiils/
-├── README.md
-└── skills/
-    ├── README.md
-    ├── orion-design/
-    └── firefly-board/
-        └── SKILL.md
-```
+- [firefly-board](skills/firefly-board/SKILL.md) — Firefly主板运维与调试
+- [ros](skills/ros/SKILL.md) — ROS开发与故障排查
+- [stm32-embedded](skills/stm32-embedded/SKILL.md) — STM32驱动与调试
 
-每个技能单独放在 `skills/<skill-name>/` 目录下。一个技能目录至少包含 `SKILL.md`，如有必要可以额外包含：
+### 界面设计
 
-```text
-scripts/       可执行脚本
-references/    参考文档
-assets/        模板、图片等资源
-```
+- [orion-design](skills/orion-design/SKILL.md) — 跨平台界面设计
+- [generative-ui-minis](skills/generative-ui-minis/SKILL.md) — 生成交互界面
 
-## 当前技能
+### 知识与发布
 
-| 技能 | 路径 | 用途 |
-|---|---|---|
-| `firefly-board` | `skills/firefly-board/SKILL.md` | Firefly 控制主板专属开发/运维/调试技能，覆盖 SSH/ADB 连接、ROS Noetic、mihomo 代理、GPIO/I2C/UART/串口调试、开发工具与恢复流程。 |
-| `orion-design` | [Orion Design](skills/orion-design/SKILL.md) | 借鉴 Orion Store 设计界面，包含四套配色、分组、形变、导航与跨平台交互验收。 |
+- [obsidian-knowledge-manager](skills/obsidian-knowledge-manager/SKILL.md) — Obsidian知识库管理
+- [csdn-publisher-helper](skills/csdn-publisher-helper/SKILL.md) — CSDN文章与发布辅助
+- [zhihu-draft-helper](skills/zhihu-draft-helper/SKILL.md) — 知乎草稿（需另装工具）
+
+### 开发与自动化
+
+- [github-sync-helper](skills/github-sync-helper/SKILL.md) — Git与GitHub操作
+- [production-agent-public](skills/production-agent-public/SKILL.md) — 生产环境开发流程
+- [self-improving-agent](skills/self-improving-agent/SKILL.md) — 错误与经验记录
+
+### 技能管理
+
+- [find-skills](skills/find-skills/SKILL.md) — 检索技能
+- [skill-creator](skills/skill-creator/SKILL.md) — 编写技能
+- [example-skill](skills/example-skill/SKILL.md) — 示例模板
+
+## 来源与依赖
+
+- `firefly-board`、`orion-design` 来自本仓库，其余 12 项整理自 [my_mini_skills 固定版本](https://github.com/liueggy/my_mini_skills/tree/15c82fafd27f5a9cae66c4e2f789fc1ea6ec9f4e)。未迁入旧分析报告、备份或个人运行记录。各项保留原作者权利。
+- `zhihu-draft-helper` 需另备 `zhihu_draft_tool.py` 和 `zhihu_draft_tool_wrapper.sh`，并设置 `ZHIHU_TOOL_DIR` 指向所在目录；源仓库不含这两个工具。
+- DOCX 与 PDF 技能受专有许可限制，不在此分发。请在 [Anthropic 官方仓库](https://github.com/anthropics/skills) 查看使用条件。
 
 ## 新增技能约定
 
